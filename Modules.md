@@ -17,7 +17,7 @@ firebaseAdmin.initializeApp({ ... your Firebase config here ... });
 That's it! You're all good to start using the Mimoto Firebase Toolkit.
 
 # MimotoFirebaseMailer
-A tiny and handy wrapper around the Firebase extension ["Trigger Email from Firestore"](https://extensions.dev/extensions/firebase/firestore-send-email)
+A tiny and handy wrapper around the Firebase extension ["Trigger Email from Firestore"](https://extensions.dev/extensions/firebase/firestore-send-email).
 
 **Import Mimoto classes**
 ```
@@ -75,3 +75,35 @@ Best wishes,
 }
 ```
 
+# MimotoFirebaseGPT
+A tiny conversational layer on top of ["OpenAI's GPT"](https://platform.openai.com/docs/guides/gpt) API.
+
+**Import Mimoto classes**
+```
+const MimotoFirebaseMailer = require('@thesocialcode/mimoto-firebase-toolkit/MimotoFirebaseGPT');
+```
+
+**Usage**
+```
+MimotoFirebaseMailer.sendMail(
+    firebaseAdmin,
+    {
+        to: "The recipient's email",
+        from: "The sender's email",
+        subject: "The mail's subject",
+        templates: {
+
+            // pass templates as strings
+            text: "Your text template"
+            html: "Your html template"
+
+            or
+
+            // pass paths to templates
+            text: { src: __dirname + '/path/to/your/template.txt' },
+	    html: { src: __dirname + '/path/to/your/template.html' }
+        }
+    },
+    { ... your data ...}
+);
+```
