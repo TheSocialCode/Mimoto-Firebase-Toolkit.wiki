@@ -45,7 +45,7 @@ MimotoFirebaseMailer.sendMail(
 	    html: { src: __dirname + '/path/to/your/template.html' }
         }
     },
-    { ... your data ...}
+    { ... your data ... }
 );
 ```
 
@@ -80,30 +80,14 @@ A tiny communication focused layer on top of OpenAI's [GPT](https://platform.ope
 
 **Import Mimoto classes**
 ```
-const MimotoFirebaseMailer = require('@thesocialcode/mimoto-firebase-toolkit/MimotoFirebaseGPT');
+const MimotoFirebaseGPT = require('@thesocialcode/mimoto-firebase-toolkit/MimotoFirebaseGPT');
 ```
 
 **Usage**
 ```
-MimotoFirebaseMailer.sendMail(
+MimotoFirebaseGPT.interview(
     firebaseAdmin,
-    {
-        to: "The recipient's email",
-        from: "The sender's email",
-        subject: "The mail's subject",
-        templates: {
-
-            // pass templates as strings
-            text: "Your text template"
-            html: "Your html template"
-
-            or
-
-            // pass paths to templates
-            text: { src: __dirname + '/path/to/your/template.txt' },
-	    html: { src: __dirname + '/path/to/your/template.html' }
-        }
-    },
-    { ... your data ...}
+    { ... your config ... },
+    { ... your data ... }
 );
 ```
