@@ -2,16 +2,22 @@
 A tiny and handy wrapper around the Firebase extension ["Trigger Email from Firestore"](https://extensions.dev/extensions/firebase/firestore-send-email)
 
 ```
+**// import Mimoto classes**
+const MimotoFirebaseMailer = require('@thesocialcode/mimoto-firebase-toolkit/MimotoFirebaseMailer');
+
+**// import Firebase classes**
 const firebaseAdmin = require('firebase-admin');
 
-firebaseAdmin.initializeApp({ ... your Firebase config here ... });
+**// import NodeJS classes**
+const path = require('path');
 
-const MimotoFirebaseMailer = require('@thesocialcode/mimoto-firebase-toolkit/MimotoFirebaseMailer');
+**// config Firebase**
+firebaseAdmin.initializeApp({ ... your Firebase config here ... });
 ```
 
 ```
 MimotoFirebaseMailer.sendMail(
-    > firebaseAdmin,
+    firebaseAdmin,
     {
         to: 'email of the recipient',
         from: 'email of the sender',
