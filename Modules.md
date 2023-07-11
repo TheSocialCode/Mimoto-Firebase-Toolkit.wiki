@@ -37,10 +37,19 @@ MimotoFirebaseMailer.sendMail(
         from: 'email of the sender',
         subject: 'your subject',
         templates: {
-            text:
-            html:
+
+            // pass templates as strings
+            text: 'the text template'
+            html: 'the html template'
+
+            or
+
+            // pass paths to templates
+            text: { src: __dirname + '/path/to/your/template.txt' },
+	    html: { src: __dirname + '/path/to/your/template.html' }
         }
     },
     { ... your data ...}
 );
 ```
+
