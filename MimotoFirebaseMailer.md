@@ -34,7 +34,7 @@ MimotoFirebaseMailer.sendMail(
 ```
 Hi {{ recipient.name }},
 
-You are invited to join the team:
+We'd love you to join our team:
 {{ link }}
 
 Best wishes,
@@ -46,7 +46,7 @@ Best wishes,
 ```
 {
     "recipient": {
-        "name": "Sam"
+        "name": "Margaret"
     },
     "recipient": {
         "name": "Ada",
