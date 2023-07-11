@@ -21,7 +21,7 @@ MimotoFirebaseMailer.sendMail(
 
             or
 
-            // pass paths to templates
+            // pass absolute paths to templates
             text: { src: __dirname + '/path/to/your/template.txt' },
 	    html: { src: __dirname + '/path/to/your/template.html' }
         }
