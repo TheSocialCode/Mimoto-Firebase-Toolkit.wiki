@@ -29,6 +29,7 @@ A tiny and handy wrapper around the Firebase extension ["Trigger Email from Fire
 const MimotoFirebaseMailer = require('@thesocialcode/mimoto-firebase-toolkit/MimotoFirebaseMailer');
 ```
 
+**Usage**
 ```
 MimotoFirebaseMailer.sendMail(
     firebaseAdmin,
@@ -53,3 +54,6 @@ MimotoFirebaseMailer.sendMail(
 );
 ```
 
+**Var support**
+```
+```
