@@ -21,5 +21,4 @@ That's it! You're all good to start using the Mimoto Firebase Toolkit.
 
 - [MimotoFirebaseGPT](https://github.com/TheSocialCode/Mimoto-Firebase-Toolkit/wiki/MimotoFirebaseGPT) - A tiny communication focused layer on top of OpenAI's [GPT](https://platform.openai.com/docs/guides/gpt).
 
-- [MimotoFirebaseMailer](https://github.com/TheSocialCode/Mimoto-Firebase-Toolkit/wiki/MimotoFirebaseMailer) - A tiny and handy wrapper around the Firebase extension [Trigger Email from Firestore](https://extensions.dev/extensions/firebase/firestore-send-email).
-
+- [MimotoFirebaseMailer](https://github.com/TheSocialCode/Mimoto-Firebase-Toolkit/wiki/MimotoFirebaseMailer) - A tiny and handy wrapper around the Firebase extension "Trigger Email from Firestore"
