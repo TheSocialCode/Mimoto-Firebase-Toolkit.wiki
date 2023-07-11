@@ -1,6 +1,6 @@
 The Mimoto Firebase Toolkit offers a set of ready to use modules your can add to your [Firebase Cloud Functions](https://firebase.google.com/docs/functions), a serverless framework that lets you automatically run backend code in response to events triggered by Firebase features and HTTPS requests. 
 
-The modules in this toolkit offer frequently needed functionality thats help you rapidly create projects with the [Mimoto](https://thesocialcode.com/mimoto) and [Firebase](https://firebase.google.com) combination.
+The modules in this toolkit offer frequently needed functionality thats help you rapidly create projects with [Mimoto](https://thesocialcode.com/mimoto) on top of [Firebase](https://firebase.google.com).
 
 ## Getting started
 To start using one or more modules from the Mimoto Firebase Toolkit you need to setup a couple of line of code to the index.js in your Firebase 'functions' folder.
