@@ -76,7 +76,7 @@ Best wishes,
 ```
 
 # MimotoFirebaseGPT
-A tiny conversational layer on top of [OpenAI's GPT](https://platform.openai.com/docs/guides/gpt).
+A tiny communication focused layer on top of OpenAI's [GPT](https://platform.openai.com/docs/guides/gpt).
 
 **Import Mimoto classes**
 ```
