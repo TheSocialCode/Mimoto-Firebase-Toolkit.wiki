@@ -1,4 +1,3 @@
-# MimotoFirebaseMailer
 A tiny and handy wrapper around the Firebase extension [Trigger Email from Firestore](https://extensions.dev/extensions/firebase/firestore-send-email).
 
 **Import Mimoto classes**
