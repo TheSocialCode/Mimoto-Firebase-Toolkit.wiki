@@ -54,6 +54,29 @@ MimotoFirebaseMailer.sendMail(
 );
 ```
 
-**Var support**
+**Example template**
 ```
+Hi {{ recipient.name }},
+
+You are invited to join the team:
+{{ link }}
+
+Best wishes,
+
+{{ sender.name }} ✨ {{ sender.pronouns}}
 ```
+
+**Example data**
+```
+{
+    "recipient": {
+        "name": "The recipient's name"
+    },
+    "recipient": {
+        "name": "The senders's name",
+        "pronouns": "The senders's pronouns",
+    },
+    "link": "This project's link to add to the email"
+}
+```
+
