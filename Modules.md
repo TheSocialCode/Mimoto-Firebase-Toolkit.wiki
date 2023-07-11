@@ -4,22 +4,17 @@ The Mimoto Firebase Toolkit offers a set of ready to use modules your can add to
 # Getting started
 To start using one or more modules from the Mimoto Firebase Toolkit you need to setup a couple of line of code to the index.js in your Firebase 'functions' folder.
 
-Import Mimoto classes**
-```
-const MimotoFirebaseMailer = require('@thesocialcode/mimoto-firebase-toolkit/MimotoFirebaseMailer');
-```
-
-Import Firebase classes
+**Import Firebase classes**
 ```
 const firebaseAdmin = require('firebase-admin');
 ```
 
-Import NodeJS classes
+**Import NodeJS classes**
 ```
 const path = require('path');
 ```
 
-Config Firebase
+**Config Firebase**
 ```
 firebaseAdmin.initializeApp({ ... your Firebase config here ... });
 ```
@@ -28,6 +23,11 @@ That's it! You're all good to start using the Mimoto Firebase Toolkit.
 
 # MimotoFirebaseMailer
 A tiny and handy wrapper around the Firebase extension ["Trigger Email from Firestore"](https://extensions.dev/extensions/firebase/firestore-send-email)
+
+**Import Mimoto classes**
+```
+const MimotoFirebaseMailer = require('@thesocialcode/mimoto-firebase-toolkit/MimotoFirebaseMailer');
+```
 
 ```
 MimotoFirebaseMailer.sendMail(
