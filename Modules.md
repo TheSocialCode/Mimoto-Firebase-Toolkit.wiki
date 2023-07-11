@@ -11,7 +11,7 @@ const MimotoFirebaseMailer = require('@thesocialcode/mimoto-firebase-toolkit/Mim
 
 `
 MimotoFirebaseMailer.sendMail(
-    firebaseAdmin,
+    > firebaseAdmin,
     {
         to: 'email of the recipient',
         from: 'email of the sender',
