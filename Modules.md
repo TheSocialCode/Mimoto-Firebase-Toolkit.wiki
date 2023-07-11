@@ -34,14 +34,14 @@ const MimotoFirebaseMailer = require('@thesocialcode/mimoto-firebase-toolkit/Mim
 MimotoFirebaseMailer.sendMail(
     firebaseAdmin,
     {
-        to: 'email of the recipient',
-        from: 'email of the sender',
-        subject: 'your subject',
+        to: "The recipient's email",
+        from: "The sender's email",
+        subject: "The mail's subject",
         templates: {
 
             // pass templates as strings
-            text: 'the text template'
-            html: 'the html template'
+            text: "Your text template"
+            html: "Your html template"
 
             or
 
