@@ -52,6 +52,6 @@ Best wishes,
         "name": "Ada",
         "pronouns": "(she/her)",
     },
-    "link": "https://linktoteamwebsite.com/join"
+    "link": "https://ogcoders.com/join"
 }
 ```
