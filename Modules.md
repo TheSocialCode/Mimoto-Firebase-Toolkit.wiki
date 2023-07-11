@@ -9,11 +9,6 @@ To start using one or more modules from the Mimoto Firebase Toolkit you need to 
 const firebaseAdmin = require('firebase-admin');
 ```
 
-**Import NodeJS classes**
-```
-const path = require('path');
-```
-
 **Config Firebase**
 ```
 firebaseAdmin.initializeApp({ ... your Firebase config here ... });
