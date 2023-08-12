@@ -48,10 +48,10 @@ Best wishes,
     "recipient": {
         "name": "Margaret"
     },
+    "link": "https://ogcoders.com/join",
     "sender": {
         "name": "Ada",
         "pronouns": "(she/her)",
-    },
-    "link": "https://ogcoders.com/join"
+    }
 }
 ```
