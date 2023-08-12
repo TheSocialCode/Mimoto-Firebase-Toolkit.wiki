@@ -48,7 +48,7 @@ Best wishes,
     "recipient": {
         "name": "Margaret"
     },
-    "recipient": {
+    "sender": {
         "name": "Ada",
         "pronouns": "(she/her)",
     },
